@@ -1,0 +1,158 @@
+/* =============================================
+   The Wandering Photographer - style.css
+   Exercise 4: Web Accessibility
+   ============================================= */
+
+/* --- Reset --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* --- Body: pink background --- */
+body {
+  background-color: hotpink;
+  font-family: Georgia, serif;
+  color: #000;
+}
+
+/* --- Skip Link: hidden offscreen, appears on keyboard focus --- */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: auto;
+  background: #000;
+  color: #fff;
+  padding: 8px 16px;
+  text-decoration: none;
+  font-size: 1rem;
+  z-index: 100;
+}
+
+.skip-link:focus {
+  left: 0;
+  top: 0;
+}
+
+/* --- Header --- */
+header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 15px 20px 5px;
+  position: relative;
+}
+
+/* Decorative divider image */
+.divider {
+  width: 220px;
+  margin-bottom: 8px;
+}
+
+/* Shopping cart button - top right */
+.cart-btn {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  background: white;
+  border: 1px solid #333;
+  padding: 6px 12px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  border-radius: 4px;
+  font-family: Georgia, serif;
+}
+
+.cart-btn:hover {
+  background: #f0f0f0;
+}
+
+/* Visible focus for keyboard users */
+.cart-btn:focus {
+  outline: 3px solid #000;
+  outline-offset: 2px;
+}
+
+/* --- Main Content --- */
+main {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 10px 20px;
+}
+
+/* --- Photo Cards --- */
+article.photo-card {
+  margin-bottom: 20px;
+}
+
+article.photo-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Caption below each photo */
+.caption {
+  font-size: 0.85rem;
+  color: #7a0050;
+  padding: 5px 2px;
+  line-height: 1.4;
+}
+
+/* Add to Basket button */
+article.photo-card button {
+  display: block;
+  background-color: #7a0050;
+  color: #fff;
+  border: none;
+  padding: 6px 16px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  margin-top: 4px;
+  border-radius: 3px;
+  font-family: Georgia, serif;
+}
+
+article.photo-card button:hover {
+  background-color: #5a003a;
+}
+
+/* Visible focus for keyboard users */
+article.photo-card button:focus {
+  outline: 3px solid #000;
+  outline-offset: 2px;
+}
+
+/* --- Footer --- */
+footer {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 10px 20px 30px;
+  font-size: 0.85rem;
+  color: #7a0050;
+}
+
+footer p {
+  margin-bottom: 8px;
+}
+
+footer nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+footer nav ul li {
+  margin-bottom: 3px;
+}
+
+footer nav a {
+  color: #0000cc;
+  text-decoration: underline;
+  font-size: 0.85rem;
+}
+
+footer nav a:focus {
+  outline: 3px solid #000;
+  outline-offset: 2px;
+}

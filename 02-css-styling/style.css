@@ -1,0 +1,72 @@
+/* ================================
+   Machine Gym - Our Story Page
+   CSS Stylesheet - Exercise 2
+   ================================ */
+
+/* Apply dark background to the full page and set default font */
+body {
+    background-color: #2b2b2b;
+    margin: 0;
+    padding: 20px 0;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    color: #000000;
+}
+
+/* Centre the content and constrain the width with a white card */
+.wrapper {
+    max-width: 550px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 30px 40px;
+}
+
+/* Main h1 - large green centred heading */
+h1 {
+    color: #4caf50;
+    text-align: center;
+    font-size: 2.5em;
+    font-style: italic;
+    margin-bottom: 10px;
+}
+
+/* Section h2 headings - green, centred, italic */
+h2 {
+    color: #4caf50;
+    text-align: center;
+    font-size: 1.6em;
+    font-style: italic;
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+
+/* Paragraph text - small, black, justified */
+p {
+    line-height: 1.6;
+    margin-bottom: 10px;
+    color: #000000;
+}
+
+/* Did You Know aside box - green background */
+.did-you-know {
+    background-color: #4caf50;
+    padding: 15px 20px;
+    margin: 20px 0;
+    border-radius: 4px;
+}
+
+/* Did You Know heading - white, italic */
+.did-you-know h3 {
+    color: #ffffff;
+    font-style: italic;
+    font-size: 1.1em;
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+/* Did You Know paragraph text - white */
+.did-you-know p {
+    color: #ffffff;
+    font-size: 0.9em;
+    margin: 0;
+}

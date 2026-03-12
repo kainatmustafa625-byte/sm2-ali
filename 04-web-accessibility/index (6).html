@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Wandering Photographer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Skip to main content - hidden until tabbed to by keyboard users -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Page header -->
+  <header>
+    <!-- Decorative divider - empty alt so screen readers ignore it -->
+    <img src="TheDivider.png" alt="" class="divider" />
+
+    <!-- Shopping cart button -->
+    <button type="button" class="cart-btn" aria-label="Go to shopping cart">
+      🛒 Shopping Cart
+    </button>
+  </header>
+
+  <!-- Main content -->
+  <main id="main-content">
+
+    <!-- Photo 1: Ocean -->
+    <article class="photo-card">
+      <img src="OceanPhoto.jpg"
+        alt="Two people sitting on white rocky cliffs overlooking a calm turquoise ocean at sunset in Greenland" />
+      <p class="caption">
+        This was from a fabulous trip to the cost of Greenland with my family.
+        The water was lovely, but very cold!
+      </p>
+      <button type="button" aria-label="Add ocean Greenland photo to basket">
+        Add to Basket
+      </button>
+    </article>
+
+    <!-- Photo 2: Bridge -->
+    <article class="photo-card">
+      <img src="BridgePhoto.jpg"
+        alt="Looking up at the tall red steel towers and cables of the Golden Gate Bridge against a bright blue sky" />
+      <p class="caption">
+        A picture of the Golden Gate Bridge. New York! New York!
+      </p>
+      <button type="button" aria-label="Add Golden Gate Bridge photo to basket">
+        Add to Basket
+      </button>
+    </article>
+
+    <!-- Photo 3: Valley -->
+    <article class="photo-card">
+      <img src="ValleyPhoto.jpg"
+        alt="A wide glacier valley in Greenland with a deep blue fjord stretching between rocky mountains" />
+      <p class="caption">
+        Another great photo from Greenland. It's a river valley where a glacier used to be.
+      </p>
+      <button type="button" aria-label="Add Greenland glacier valley photo to basket">
+        Add to Basket
+      </button>
+    </article>
+
+    <!-- Photo 4: Waterfall -->
+    <article class="photo-card">
+      <img src="WaterfallPhoto.jpg"
+        alt="A powerful waterfall crashing down mossy green cliffs into a misty blue pool below" />
+      <p class="caption">
+        The waterfall made such a lovely sound. I could have fallen asleep!
+      </p>
+      <button type="button" aria-label="Add waterfall photo to basket">
+        Add to Basket
+      </button>
+    </article>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>Copyright The Wandering Photographer 2018.</p>
+    <nav aria-label="Footer navigation">
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">About me</a></li>
+      </ul>
+    </nav>
+  </footer>
+
+</body>
+
+</html>

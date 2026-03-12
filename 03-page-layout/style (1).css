@@ -1,0 +1,111 @@
+/* =============================================
+   J's Gallery - style.css
+   Exercise 3: Page Layout
+   Uses Flexbox and CSS Grid for layout
+   ============================================= */
+
+/* --- Reset & Base Styles --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, serif;
+  font-size: 16px;
+  color: #222;
+  background-color: #fff;
+}
+
+/* --- Header --- */
+header {
+  text-align: center;
+  padding: 30px 20px 10px;
+  border-bottom: 1px solid #ccc;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+/* --- Navigation --- */
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 10px 0;
+}
+
+nav a {
+  text-decoration: underline;
+  color: #555;
+  font-size: 1rem;
+}
+
+nav a:hover {
+  color: #000;
+}
+
+/* --- Main Content --- */
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* --- Intro Section: Flexbox layout (text left, image right) --- */
+.intro {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+.intro-text {
+  flex: 1;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.intro-text p {
+  margin-bottom: 15px;
+}
+
+.intro-image {
+  flex-shrink: 0;
+  width: 220px;
+}
+
+.intro-image img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+}
+
+/* --- Gallery Section: CSS Grid layout --- */
+.gallery {
+  display: grid;
+  /* Two equal columns */
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto auto auto;
+  gap: 4px;
+}
+
+/* All gallery items share the same height */
+.gallery-item {
+  overflow: hidden;
+  height: 200px;
+}
+
+.gallery-item img,
+.gallery-item video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
